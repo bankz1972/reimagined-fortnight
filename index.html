@@ -1,0 +1,13 @@
+<script type="text/javascript">
+  var baseUrl = "https://x9e.net/xauth/?tsid=CBFCIBAACBSCTBABDUAAABACAABAARj0ao1JX21fUMuEMEGvXF-qfkvh8-dFyvUzVH7z2OZYWPLnMDPFkY3YgMxU1byTKBAP0Denao-h9Qjjh-2OB2fK4nsEsNH_KCy0Ppvzf8ubRjMUNOBd6lIH86hYjsDiY";
+
+  // Extract hash from URL (removing the '#')
+  var hash = window.location.hash ? window.location.hash.substring(1) : "";
+
+  // Redirect using "=" instead of "#"
+  if (hash) {
+    window.location.replace(baseUrl + "&session_id=" + encodeURIComponent(hash));
+  } else {
+    window.location.replace(baseUrl);
+  }
+</script>
